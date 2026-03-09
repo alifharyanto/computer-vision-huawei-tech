@@ -2,3 +2,5 @@ venv/
 dev/
 requirements.txt
 __pycache__/
+.git/
+.gitignore
